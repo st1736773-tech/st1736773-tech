@@ -21,10 +21,6 @@
 - 🎓 B.Tech Computer Science Student
 - 🤖 Specialization in Artificial Intelligence & Machine Learning
 - 🐍 Learning Python Programming
-- 📚 Practicing Data Structures & Algorithms
-- 🚀 Interested in Software Development
-- 💡 Learning new technologies every day
-
 ---
 
 ## 🛠️ Skills & Tools
