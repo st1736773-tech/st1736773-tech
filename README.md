@@ -30,11 +30,6 @@
 
 ---
 
-## 🚀 My Projects
-- 📊 Data Visualization
-
----
-
 <div align="center">
 
 ### 💙 Thanks for visiting my profile!
