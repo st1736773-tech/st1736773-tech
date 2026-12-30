@@ -30,11 +30,9 @@
 
 ---
 
-<!-- ==================== ABOUT ME ==================== -->
-
 ## 👩‍💻 About Me
 
-- 🎓 B.Tech Computer Science student specializing in AI & Machine Learning.
+- 🎓 B.Tech Computer Science student specializing in AI &amp; Machine Learning.
 - 💻 Interested in Software Development and Artificial Intelligence.
 - 🌱 Currently learning Python, Data Structures and Algorithms.
 - 🚀 Exploring new technologies and building projects.
@@ -43,21 +41,19 @@
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
-
-## 🛠️ Languages, Tools & Technologies
+## 🛠️ Languages, Tools &amp; Technologies
 
 ### 💻 Programming Language
 
-<div align="left">
+<div align="center">
 
 <img src="https://skillicons.dev/icons?i=python" alt="Python"/>
 
 </div>
 
-### ⚙️ Tools & Technologies
+### ⚙️ Tools &amp; Technologies
 
-<div align="left">
+<div align="center">
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,mongodb,mysql" alt="Tools and Technologies"/>
 
@@ -76,8 +72,6 @@
 
 ---
 
-<!-- ==================== GITHUB STATS ==================== -->
-
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -90,8 +84,6 @@
 
 ---
 
-<!-- ==================== STREAK ==================== -->
-
 ## 🔥 GitHub Contribution Streak
 
 <div align="center">
@@ -102,8 +94,6 @@
 
 ---
 
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
-
 ## 🐍 Contribution Snake
 
 <div align="center">
@@ -113,8 +103,6 @@
 </div>
 
 ---
-
-<!-- ==================== PROJECTS ==================== -->
 
 ## 🚀 My Projects
 
@@ -137,8 +125,6 @@
 
 ---
 
-<!-- ==================== CONNECT ==================== -->
-
 ## 🌐 Connect With Me
 
 <div align="center">
@@ -158,8 +144,6 @@
 </div>
 
 ---
-
-<!-- ==================== FOOTER ==================== -->
 
 <div align="center">
 
