@@ -23,7 +23,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode,mongodb,mysql" />
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
 
 </div>
 
