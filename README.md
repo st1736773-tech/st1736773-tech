@@ -35,17 +35,6 @@
 
 </div>
 
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=st1736773-tech&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=st1736773-tech&layout=compact&theme=tokyonight)
-
-</div>
 
 ---
 
