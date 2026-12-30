@@ -1,21 +1,12 @@
 <div align="center">
-
 # 👋 Hi, I'm Shreya Tiwari
-
 ### 💻 Python Developer | AI & ML Enthusiast
-
 <img src="https://komarev.com/ghpvc/?username=st1736773-tech&style=for-the-badge&color=blue" />
-
 <br><br>
-
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/st1736773-tech)
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shreya-tiwari-274a89380/)
-
 </div>
-
 ---
-
 ## 👩‍💻 About Me
 
 - 🎓 B.Tech Computer Science Student
