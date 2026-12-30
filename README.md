@@ -65,28 +65,26 @@
 | 🐬 MySQL | Relational Database |
 
 ---
-
-## 📊 GitHub Statistics
+## GitHub static 
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=st1736773-tech&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;count_private=true" alt="GitHub Stats"/>
+<img height="180em"
+src="https://github-stats-extended.vercel.app/api?username=st1736773-tech&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=st1736773-tech&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top Languages"/>
+<img height="180em"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=st1736773-tech&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
-
----
 
 ## 🔥 GitHub Contribution Streak
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=st1736773-tech&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=st1736773-tech&theme=tokyonight&hide_border=true"/>
 
 </div>
 
----
 
 ## 🐍 Contribution Snake
 
