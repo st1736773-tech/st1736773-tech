@@ -49,22 +49,8 @@
 
 ---
 
-## 🔥 My GitHub Streak
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=st1736773-tech&theme=tokyonight)
-
-</div>
-
----
-
 ## 🚀 My Projects
-
-- 🐍 Python Projects
 - 📊 Data Visualization
-- 🤖 AI & ML Projects
-- 💰 Expense Tracker
 
 ---
 
